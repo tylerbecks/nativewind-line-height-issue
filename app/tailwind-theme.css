@@ -1,0 +1,30 @@
+@import './figma-vars.css';
+
+@theme inline {
+  --leading-2xl: var(--text-2xl-line-height);
+  --leading-2xs: var(--text-2xs-line-height);
+  --leading-3xs: var(--text-3xs-line-height);
+  --leading-lg: var(--text-lg-line-height);
+  --leading-md: var(--text-md-line-height);
+  --leading-sm: var(--text-sm-line-height);
+  --leading-xl: var(--text-xl-line-height);
+  --leading-xs: var(--text-xs-line-height);
+
+  --text-2xl: var(--text-2xl-font-size);
+  --text-2xs: var(--text-2xs-font-size);
+  --text-3xs: var(--text-3xs-font-size);
+  --text-lg: var(--text-lg-font-size);
+  --text-md: var(--text-md-font-size);
+  --text-sm: var(--text-sm-font-size);
+  --text-xl: var(--text-xl-font-size);
+  --text-xs: var(--text-xs-font-size);
+
+  --tracking-2xl: var(--text-2xl-letter-spacing);
+  --tracking-2xs: var(--text-2xs-letter-spacing);
+  --tracking-3xs: var(--text-3xs-letter-spacing);
+  --tracking-lg: var(--text-lg-letter-spacing);
+  --tracking-md: var(--text-md-letter-spacing);
+  --tracking-sm: var(--text-sm-letter-spacing);
+  --tracking-xl: var(--text-xl-letter-spacing);
+  --tracking-xs: var(--text-xs-letter-spacing);
+}

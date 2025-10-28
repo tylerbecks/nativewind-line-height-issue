@@ -1,0 +1,35 @@
+@layer base {
+  :root {
+    --text-3xs-font-size: 11px;
+    --text-3xs-letter-spacing: 0;
+    --text-3xs-line-height: 13px;
+
+    --text-2xs-font-size: 12px;
+    --text-2xs-letter-spacing: 0;
+    --text-2xs-line-height: 16px;
+
+    --text-xs-font-size: 13px;
+    --text-xs-letter-spacing: -0.08px;
+    --text-xs-line-height: 18px;
+
+    --text-sm-font-size: 15px;
+    --text-sm-letter-spacing: -0.23px;
+    --text-sm-line-height: 20px;
+
+    --text-md-font-size: 17px;
+    --text-md-letter-spacing: -0.43px;
+    --text-md-line-height: 22px;
+
+    --text-lg-font-size: 18px;
+    --text-lg-letter-spacing: -0.44px;
+    --text-lg-line-height: 26px;
+
+    --text-xl-font-size: 20px;
+    --text-xl-letter-spacing: 0;
+    --text-xl-line-height: 28px;
+
+    --text-2xl-font-size: 24px;
+    --text-2xl-letter-spacing: 0;
+    --text-2xl-line-height: 32px;
+  }
+}
